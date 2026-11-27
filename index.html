@@ -2,183 +2,178 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Deaa Rrudhani — Systèmes & Réseaux</title>
-<meta name="description" content="Deaa Rrudhani, étudiante en systèmes et réseaux au Geneva Institute of Technology. CV, LinkedIn et projets GitHub.">
+<meta name="description" content="Deaa Rrudhani, étudiante en systèmes et réseaux au Geneva Institute of Technology. CV, LinkedIn et GitHub.">
 <meta property="og:title" content="Deaa Rrudhani — Systèmes & Réseaux">
 <meta property="og:description" content="Étudiante en systèmes et réseaux au GIT Genève. Objectif : cybersécurité, cloud et DevSecOps.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0b1220">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%233b82f6'%3EDR%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F7F2EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23C88D92'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='700' font-size='24' text-anchor='middle' fill='%23ffffff'%3EDR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0b1220; --bg2:#0f1a2e; --card:#111d33; --line:#1e2d4a;
-    --text:#e8eefc; --muted:#8fa3c7; --blue:#3b82f6; --blue2:#60a5fa;
+    --cream:#F7F2EE;
+    --blush:#F3DCE0;
+    --text:#3A2E2E;
+    --muted:#7A6868;
+    --rose:#C88D92;
+    --rose-dark:#B5797E;
+    --powder:#DFB6B8;
+    --card:#FFFDFB;
+    --line:#E5D4D0;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html,body{height:100%}
   body{
-    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-    background:var(--bg); color:var(--text); line-height:1.6;
+    font-family:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--text);
+    background:var(--cream);
+    background-image:linear-gradient(180deg,var(--cream) 0%,var(--cream) 45%,var(--blush) 100%);
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
     min-height:100vh;
-    background-image:
-      radial-gradient(900px 500px at 85% -10%, rgba(59,130,246,.18), transparent 60%),
-      radial-gradient(700px 400px at -10% 110%, rgba(59,130,246,.10), transparent 60%),
-      linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-    background-size:auto,auto,40px 40px,40px 40px;
+    min-height:100dvh;
   }
-  a{color:inherit}
-  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 40px}
-
-  /* ---------- hero ---------- */
-  .hero{display:flex;gap:32px;align-items:center}
-  .avatar{width:132px;height:132px;border-radius:50%;flex:none;
-    border:2px solid rgba(59,130,246,.55);box-shadow:0 0 0 6px rgba(59,130,246,.08),0 10px 40px rgba(0,0,0,.4);object-fit:cover}
-  .kicker{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.82rem;color:var(--blue2);letter-spacing:.04em}
-  h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.1;letter-spacing:-.02em;margin:.25rem 0 .5rem}
-  .role{font-size:1.08rem;color:var(--muted)}
-  .role strong{color:var(--text);font-weight:600}
-  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:.9rem;color:var(--muted)}
-  .meta span{display:inline-flex;align-items:center;gap:6px}
-  .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e}
-
-  /* ---------- buttons ---------- */
-  .actions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px 0 12px}
-  .btn{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;text-decoration:none;
-    background:var(--card);border:1px solid var(--line);transition:transform .15s,border-color .15s,background .15s}
-  .btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--blue);outline:none}
-  .btn svg{width:26px;height:26px;flex:none}
-  .btn b{display:block;font-size:1rem}
-  .btn small{display:block;color:var(--muted);font-size:.8rem}
-  .btn.primary{background:linear-gradient(135deg,#2563eb,#3b82f6);border-color:transparent}
-  .btn.primary small{color:#dbeafe}
-  .btn.primary:hover{background:linear-gradient(135deg,#1d4ed8,#2563eb)}
-  .sub{font-size:.85rem;color:var(--muted);text-align:center}
-  .sub a{color:var(--blue2)}
-
-  /* ---------- sections ---------- */
-  section{margin-top:56px}
-  h2{font-size:.82rem;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--blue2);
-    letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:12px}
-  h2::after{content:"";flex:1;height:1px;background:var(--line)}
-  .about p{color:#c9d5ee;margin-bottom:12px;max-width:72ch}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-  .tag{font-size:.82rem;padding:5px 11px;border-radius:999px;background:rgba(59,130,246,.10);border:1px solid rgba(59,130,246,.28);color:#cfe0ff}
-
-  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  .proj{display:block;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,transform .15s}
-  .proj:hover,.proj:focus-visible{border-color:var(--blue);transform:translateY(-2px);outline:none}
-  .proj h3{font-size:1rem;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
-  .proj h3 span{color:var(--blue2);font-weight:400}
-  .proj p{font-size:.9rem;color:var(--muted)}
-  .proj code{display:block;margin-top:10px;font-size:.78rem;color:#7d93ba}
-
-  .timeline{display:grid;gap:12px}
-  .tl{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-left:2px solid var(--blue);background:rgba(17,29,51,.6);border-radius:0 12px 12px 0}
-  .tl b{display:block}
-  .tl span{color:var(--muted);font-size:.9rem}
-  .tl time{color:var(--blue2);font-size:.85rem;white-space:nowrap;font-family:ui-monospace,Menlo,Consolas,monospace}
-
-  footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.85rem;color:var(--muted)}
-  footer a{color:var(--blue2);text-decoration:none}
-
-  @media (max-width:720px){
-    .wrap{padding:36px 18px 28px}
-    .hero{flex-direction:column;text-align:center;gap:18px}
-    .meta{justify-content:center}
-    .actions{grid-template-columns:1fr}
-    .projects{grid-template-columns:1fr}
-    .tl{flex-direction:column;gap:2px}
+  .page{
+    min-height:100vh;
+    min-height:100dvh;
+    max-width:420px;
+    margin:0 auto;
+    padding:max(28px,env(safe-area-inset-top)) 22px max(22px,env(safe-area-inset-bottom));
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:26px;
   }
-  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+  /* ---------- en-tête ---------- */
+  .profile{text-align:center}
+  .avatar{
+    width:104px;height:104px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px;
+    border:2px solid var(--rose);padding:3px;background:var(--card);
+    box-shadow:0 8px 24px rgba(200,141,146,.22);
+  }
+  h1{font-size:1.65rem;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+  .badge{
+    display:inline-flex;align-items:center;gap:7px;margin-top:9px;
+    padding:5px 13px;border-radius:999px;
+    background:rgba(223,182,184,.45);border:1px solid var(--powder);
+    font-size:.78rem;font-weight:600;color:var(--text);
+  }
+  .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose)}
+  .bio{margin:14px auto 0;max-width:34ch;font-size:.95rem;line-height:1.55;color:var(--muted)}
+  .bio strong{color:var(--text);font-weight:600}
+  .langs{margin-top:10px;font-size:.78rem;letter-spacing:.14em;color:var(--muted)}
+
+  /* ---------- boutons ---------- */
+  .links{display:flex;flex-direction:column;gap:12px}
+  .btn{
+    display:flex;align-items:center;gap:14px;
+    min-height:62px;padding:12px 18px;border-radius:16px;
+    text-decoration:none;color:var(--text);
+    background:var(--card);border:1px solid var(--line);
+    box-shadow:0 2px 10px rgba(58,46,46,.05);
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:hover,.btn:focus-visible{
+    transform:translateY(-2px);border-color:var(--powder);
+    box-shadow:0 8px 22px rgba(200,141,146,.18);outline:none;
+  }
+  .btn:active{transform:translateY(0)}
+  .btn .ico{
+    width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;
+    background:var(--cream);color:var(--rose-dark);
+  }
+  .btn .ico svg{width:20px;height:20px}
+  .btn .txt{flex:1;min-width:0}
+  .btn b{display:block;font-size:1rem;font-weight:600}
+  .btn small{display:block;font-size:.8rem;color:var(--muted)}
+  .btn .arrow{color:var(--powder);font-size:1.1rem}
+
+  .btn.primary{background:var(--rose);border-color:var(--rose);color:#fff;box-shadow:0 8px 22px rgba(200,141,146,.35)}
+  .btn.primary .ico{background:rgba(255,255,255,.22);color:#fff}
+  .btn.primary small{color:rgba(255,255,255,.85)}
+  .btn.primary .arrow{color:rgba(255,255,255,.8)}
+  .btn.primary:hover,.btn.primary:focus-visible{background:var(--rose-dark);border-color:var(--rose-dark)}
+
+  /* ---------- pied ---------- */
+  .foot{text-align:center;font-size:.85rem;color:var(--muted);line-height:1.9}
+  .foot a,.foot button{
+    color:var(--text);font:inherit;font-weight:600;text-decoration:none;
+    border-bottom:1px solid var(--powder);background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;padding:0;
+  }
+  .foot a:hover,.foot button:hover{color:var(--rose-dark)}
+  .sep{margin:0 8px;color:var(--powder)}
+  .copied{display:inline-block;margin-left:6px;font-size:.75rem;color:var(--rose-dark);opacity:0;transition:opacity .2s}
+  .copied.show{opacity:1}
+
+  /* petits écrans (ex. iPhone SE) : on resserre pour rester sur un écran */
+  @media (max-height:700px){
+    .page{gap:18px;padding-top:18px;padding-bottom:14px}
+    .avatar{width:86px;height:86px;margin-bottom:10px}
+    h1{font-size:1.45rem}
+    .bio{font-size:.9rem;margin-top:10px}
+    .btn{min-height:56px;padding:10px 16px}
+  }
+  /* grands écrans */
+  @media (min-width:768px){
+    .page{max-width:440px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main class="wrap">
+<main class="page">
 
-  <header class="hero">
-    <img class="avatar" src="photo.jpg" alt="Photo de Deaa Rrudhani" width="132" height="132">
-    <div>
-      <div class="kicker">~/portfolio $ whoami</div>
-      <h1>Deaa Rrudhani</h1>
-      <p class="role"><strong>Étudiante en systèmes &amp; réseaux</strong> au Geneva Institute of Technology — objectif : cybersécurité, cloud et DevSecOps.</p>
-      <div class="meta">
-        <span><i class="dot" aria-hidden="true"></i>Recherche de stage</span>
-        <span>Genève et environs</span>
-        <span>FR · EN · SQ · ES</span>
-      </div>
-    </div>
+  <header class="profile">
+    <img class="avatar" src="photo.jpg" alt="Photo de Deaa Rrudhani" width="104" height="104">
+    <h1>Deaa Rrudhani</h1>
+    <span class="badge">Recherche de stage · Genève</span>
+    <p class="bio"><strong>Étudiante en systèmes &amp; réseaux</strong> au Geneva Institute of Technology — objectif : cybersécurité, cloud et DevSecOps.</p>
+    <p class="langs">FR · EN · SQ · ES</p>
   </header>
 
-  <nav class="actions" aria-label="Liens principaux">
+  <nav class="links" aria-label="Liens">
     <a class="btn primary" href="CV_Deaa_Rrudhani.pdf" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
-      <span><b>Mon CV</b><small>Consulter le PDF</small></span>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+      <span class="txt"><b>Mon CV</b><small>Consulter le PDF</small></span>
+      <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="btn" href="https://www.linkedin.com/in/deaa-rrudhani-25ab29301/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="#60a5fa" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.850 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.780-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-      <span><b>LinkedIn</b><small>Parcours et expériences</small></span>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span>
+      <span class="txt"><b>LinkedIn</b><small>Parcours et expériences</small></span>
+      <span class="arrow" aria-hidden="true">→</span>
     </a>
     <a class="btn" href="https://github.com/drrdh23" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="#e8eefc" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-      <span><b>GitHub</b><small>Projets documentés</small></span>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>
+      <span class="txt"><b>GitHub</b><small>Projets documentés</small></span>
+      <span class="arrow" aria-hidden="true">→</span>
     </a>
   </nav>
-  <p class="sub"><a href="CV_Deaa_Rrudhani.pdf" download>Télécharger le CV</a> · <a href="mailto:deaa.rrudhani@git.swiss">deaa.rrudhani@git.swiss</a></p>
 
-  <section class="about" aria-labelledby="a-propos">
-    <h2 id="a-propos">À propos</h2>
-    <p>Étudiante en première année au Geneva Institute of Technology, je construis des bases solides en infrastructure : réseau, systèmes Linux et Windows, virtualisation. Chaque TP est documenté comme en entreprise — objectif, plan d'adressage, étapes, tests — puis publié sur GitHub.</p>
-    <p>Ma formation fonctionne en alternance (1 semaine de cours, 3 semaines de projets), ce qui me permet d'effectuer un stage régulier tout au long de l'année.</p>
-    <div class="tags">
-      <span class="tag">GNS3</span><span class="tag">VLAN · routage · NAT</span><span class="tag">VPN IPsec</span><span class="tag">ACL</span>
-      <span class="tag">Ubuntu</span><span class="tag">nftables</span><span class="tag">Windows 11 · PowerShell</span>
-      <span class="tag">VMware ESXi</span><span class="tag">Proxmox</span><span class="tag">P2V · PRA</span>
-      <span class="tag">HTML · CSS · JavaScript</span><span class="tag">Git · GitHub</span>
-    </div>
-  </section>
-
-  <section aria-labelledby="projets">
-    <h2 id="projets">Projets</h2>
-    <div class="projects">
-      <a class="proj" href="https://github.com/drrdh23/virtualization-labs" target="_blank" rel="noopener">
-        <h3>Labs de virtualisation <span>↗</span></h3>
-        <p>Infrastructure PME de 3 serveurs, plan de reprise par snapshots, réseau isolé avec pare-feu nftables, migration P2V, comparatif VMware / Proxmox.</p>
-        <code>virtualization-labs</code>
-      </a>
-      <a class="proj" href="https://github.com/drrdh23/multisite-ipsec-vpn-lab" target="_blank" rel="noopener">
-        <h3>Réseau multi-sites + VPN IPsec <span>↗</span></h3>
-        <p>PME sur deux sites : VLAN par service, routage inter-VLAN et tunnel VPN IPsec site-à-site chiffré.</p>
-        <code>multisite-ipsec-vpn-lab</code>
-      </a>
-      <a class="proj" href="https://github.com/drrdh23/ccna-lab-routing-nat-ssh" target="_blank" rel="noopener">
-        <h3>TP final ICND1 <span>↗</span></h3>
-        <p>Réseau sur trois sites : découpage VLSM, routage statique, NAT/PAT, administration SSH, intégration de VM Windows et Ubuntu.</p>
-        <code>ccna-lab-routing-nat-ssh</code>
-      </a>
-      <a class="proj" href="https://github.com/drrdh23/network-labs-gns3" target="_blank" rel="noopener">
-        <h3>Labs réseau GNS3 <span>↗</span></h3>
-        <p>4 labs progressifs : bureau de 8 postes, segmentation VLAN, routeur pare-feu (NAT, ACL), diagnostic de panne OSI.</p>
-        <code>network-labs-gns3</code>
-      </a>
-    </div>
-  </section>
-
-  <section aria-labelledby="parcours">
-    <h2 id="parcours">Parcours</h2>
-    <div class="timeline">
-      <div class="tl"><div><b>Formation en informatique, réseaux et systèmes</b><span>Geneva Institute of Technology — Genève</span></div><time>2026 – auj.</time></div>
-      <div class="tl"><div><b>Assistante administrative</b><span>VR Étanchéité 74 — site WordPress, devis, facturation</span></div><time>2023 – auj.</time></div>
-      <div class="tl"><div><b>Équipière polyvalente</b><span>McDonald's Malbuisson — Genève</span></div><time>2024 – 2026</time></div>
-      <div class="tl"><div><b>Baccalauréat scientifique</b><span>Lycée Jean Monnet — Annemasse</span></div><time>2022 – 2025</time></div>
-    </div>
-  </section>
-
-  <footer>
-    <span>© 2026 Deaa Rrudhani</span>
-    <span><a href="https://www.linkedin.com/in/deaa-rrudhani-25ab29301/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/drrdh23" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:deaa.rrudhani@git.swiss">E-mail</a></span>
+  <footer class="foot">
+    <a href="CV_Deaa_Rrudhani.pdf" download>Télécharger le CV</a>
+    <span class="sep">·</span>
+    <a href="mailto:deaa.rrudhani@git.swiss">deaa.rrudhani@git.swiss</a><br>
+    <button type="button" id="copy">Copier l'adresse e-mail</button><span class="copied" id="ok" aria-live="polite">Copiée ✓</span>
   </footer>
+
 </main>
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    var mail = 'deaa.rrudhani@git.swiss', ok = document.getElementById('ok');
+    function done(){ ok.classList.add('show'); setTimeout(function(){ ok.classList.remove('show'); }, 1800); }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(mail).then(done);
+    } else {
+      var t = document.createElement('textarea'); t.value = mail; document.body.appendChild(t);
+      t.select(); try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(t);
+    }
+  });
+</script>
 </body>
 </html>
