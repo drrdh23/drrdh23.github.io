@@ -64,6 +64,7 @@
     font-size:.78rem;font-weight:600;color:var(--text);
   }
   .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose)}
+  .monogram{display:grid;place-items:center;font-size:2.1rem;font-weight:700;letter-spacing:.02em;color:var(--rose-dark);background:var(--card)}
   .bio{margin:14px auto 0;max-width:34ch;font-size:.95rem;line-height:1.55;color:var(--muted)}
   .bio strong{color:var(--text);font-weight:600}
   .langs{margin-top:10px;font-size:.78rem;letter-spacing:.14em;color:var(--muted)}
@@ -130,7 +131,7 @@
 <main class="page">
 
   <header class="profile">
-    <img class="avatar" src="photo.jpg" alt="Photo de Deaa Rrudhani" width="104" height="104">
+    <div class="avatar monogram" aria-hidden="true">DR</div>
     <h1>Deaa Rrudhani</h1>
     <span class="badge">Recherche de stage · Genève</span>
     <p class="bio"><strong>Étudiante en systèmes &amp; réseaux</strong> au Geneva Institute of Technology — objectif : cybersécurité, cloud et DevSecOps.</p>
